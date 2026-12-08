@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Страница переехала: RedLightMC</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+  var map = [
+    ["/mechanics/mechanic-", "/mechanics/"],
+    ["/global/global-mod-", "/mechanics/"],
+    ["/guides/start", "/start/"],
+    ["/guides/mods", "/mods/"],
+    ["/roadmap/update-", "/updates/"]
+  ];
+  var p = location.pathname;
+  for (var i = 0; i < map.length; i++) {
+    if (p.indexOf(map[i][0]) === 0) { location.replace(map[i][1]); break; }
+  }
+</script>
+</head>
+<body>
+<main class="wrap section">
+  <p class="kicker">Страница переехала</p>
+  <h1 style="font-size:clamp(28px,4vw,44px)">Такой страницы здесь больше нет</h1>
+  <p class="lead">Вики собрана заново: механики, моды и гайды теперь на отдельных страницах.</p>
+  <p><a class="btn" href="/">На главную</a> <a class="btn btn--ghost" href="/mechanics/">Механики</a></p>
+</main>
+</body>
+</html>
