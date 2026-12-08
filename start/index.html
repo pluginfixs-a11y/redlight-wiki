@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как начать играть: RedLightMC</title>
+<meta name="description" content="Подключение к RedLightMC: Fabric 26.3, модпак, вайтлист, регистрация и первые команды.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=PT+Serif:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0c'/><circle cx='16' cy='16' r='6' fill='%23d8382c'/></svg>">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="/"><span class="brand__mark"></span>RedLightMC</a>
+    <button class="burger" aria-label="Меню" aria-expanded="false">Меню</button>
+    <nav class="nav">
+      <a href="/start/" aria-current="page">Начать</a>
+      <a href="/mechanics/">Механики</a>
+      <a href="/mods/">Моды</a>
+      <a href="/updates/">Обновления</a>
+      <a href="/rules/">Правила</a>
+    </nav>
+    <button class="addr" data-copy="redlightmc.fun" title="Скопировать адрес">
+      <span>redlightmc.fun</span><span class="addr__copy">копировать</span>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="section">
+    <p class="kicker">Подключение</p>
+    <h1 style="font-size:clamp(32px,4.4vw,52px);max-width:760px">Как начать играть</h1>
+    <p class="lead">Нужен Java Edition, Fabric под 26.3 и модпак сервера. Лицензия не требуется, порт указывать не нужно.</p>
+
+    <div class="split" style="margin-top:48px">
+      <aside class="side">
+        <a href="#pack">1. Модпак</a>
+        <a href="#client">2. Клиент</a>
+        <a href="#connect">3. Подключение</a>
+        <a href="#whitelist">4. Вайтлист</a>
+        <a href="#register">5. Регистрация</a>
+        <a href="#commands">Команды</a>
+        <a href="#problems">Если не заходит</a>
+      </aside>
+
+      <div>
+        <section id="pack" class="mech">
+          <div class="mech__top"><span class="mech__num">01</span><h3>Забрать модпак в Discord</h3></div>
+          <p>Сборка клиента лежит в Discord сервера. Там же выдают доступ и отвечают на вопросы. Ставить моды по одному из интернета не надо: сборка собрана под сервер, версии модов в ней уже совместимы.</p>
+          <p><a class="btn btn--ghost" href="https://discord.gg/Krrnkv3Zxz">Открыть Discord</a></p>
+        </section>
+
+        <section id="client" class="mech">
+          <div class="mech__top"><span class="mech__num">02</span><h3>Собрать клиент</h3></div>
+          <p>Сервер работает на Fabric 26.3. Что нужно сделать:</p>
+          <ul class="list">
+            <li><b>Loaders</b><span>Поставить Fabric Loader для 26.3 с fabricmc.net/use, создать профиль в лаунчере</span></li>
+            <li><b>Моды</b><span>Положить файлы из модпака в папку mods профиля</span></li>
+            <li><b>Память</b><span>Выделить 4 ГБ и больше: Voxy и дальняя прорисовка любят память</span></li>
+            <li><b>Java</b><span>Подойдёт та, что ставит лаунчер, отдельная установка не нужна</span></li>
+          </ul>
+        </section>
+
+        <section id="connect" class="mech">
+          <div class="mech__top"><span class="mech__num">03</span><h3>Добавить сервер</h3></div>
+          <p>Minecraft, Сетевая игра, Добавить сервер. В поле адреса: <span class="mono">redlightmc.fun</span>. Порт оставить пустым: клиент сам найдёт нужный по записи домена. Название любое.</p>
+          <p>Сервер появится в списке и покажет версию 26.3 и число игроков. Если вместо версии написано «несовместимо», у тебя другой клиент, вернись к шагу 2.</p>
+        </section>
+
+        <section id="whitelist" class="mech">
+          <div class="mech__top"><span class="mech__num">04</span><h3>Получить доступ</h3></div>
+          <p>Сервер закрытый, вход по вайтлисту. Напиши в Discord свой ник, тебя добавят. Без этого при подключении будет «You are not white-listed on this server».</p>
+        </section>
+
+        <section id="register" class="mech">
+          <div class="mech__top"><span class="mech__num">05</span><h3>Зарегистрироваться</h3></div>
+          <p>При первом входе сервер попросит пароль:</p>
+          <ul class="list">
+            <li><b>Первый раз</b><span class="mono">/register пароль пароль</span></li>
+            <li><b>Каждый следующий</b><span class="mono">/login пароль</span></li>
+            <li><b>Забыл пароль</b><span>Пиши в Discord, сам он не сбросится</span></li>
+          </ul>
+        </section>
+
+        <section id="commands" class="mech">
+          <div class="mech__top"><span class="mech__num">06</span><h3>Что попробовать в первый вечер</h3></div>
+          <ul class="list">
+            <li><b>/sit</b><span>Сесть где угодно, встать по Shift</span></li>
+            <li><b>Shift + ПКМ</b><span>Погладить игрока или питомца пустой рукой</span></li>
+            <li><b>Магнетиты</b><span>Два магнетита и компас возвращения дают телепорт: подробности в механиках</span></li>
+            <li><b>Вкладка достижений</b><span>Ecosystem учит механикам сервера заданиями, начни с неё</span></li>
+          </ul>
+        </section>
+
+        <section id="problems" class="mech">
+          <div class="mech__top"><span class="mech__num">07</span><h3>Если не заходит</h3></div>
+          <ul class="list">
+            <li><b>Не видно сервер</b><span>Проверь версию клиента: нужна 26.3 и Fabric, ванильный клиент не подойдёт</span></li>
+            <li><b>Кикнуло сразу</b><span>Скорее всего нет вайтлиста: напиши в Discord</span></li>
+            <li><b>Чёрный экран, лаги</b><span>Убери Voxy из mods, видеокарта не тянет дальнюю прорисовку</span></li>
+            <li><b>Вылет при загрузке мира</b><span>Не хватает памяти или моды из сборки стоят не те: переставь сборку целиком</span></li>
+          </ul>
+          <div class="note">Правила сервера: <a href="/rules/">отдельная страница</a>. Полный список механик: <a href="/mechanics/">здесь</a>.</div>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <span>RedLightMC, выживание на Fabric 26.3</span>
+    <a href="https://discord.gg/Krrnkv3Zxz">Discord сервера</a>
+    <a href="/rules/">Правила</a>
+    <span class="mono">redlightmc.fun</span>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>

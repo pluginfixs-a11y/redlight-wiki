@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedLightMC: выживание на Fabric 26.3</title>
+<meta name="description" content="Вики сервера RedLightMC: адрес redlightmc.fun, подключение, механики, моды и правила выживания на Fabric 26.3.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=PT+Serif:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0c'/><circle cx='16' cy='16' r='6' fill='%23d8382c'/></svg>">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="/"><span class="brand__mark"></span>RedLightMC</a>
+    <button class="burger" aria-label="Меню" aria-expanded="false">Меню</button>
+    <nav class="nav">
+      <a href="/start/" >Начать</a>
+      <a href="/mechanics/">Механики</a>
+      <a href="/mods/">Моды</a>
+      <a href="/updates/">Обновления</a>
+      <a href="/rules/">Правила</a>
+    </nav>
+    <button class="addr" data-copy="redlightmc.fun" title="Скопировать адрес">
+      <span>redlightmc.fun</span><span class="addr__copy">копировать</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div class="hero__grid">
+      <div>
+        <h1>Выживание<br>на краю мира</h1>
+        <p class="lead">Fabric 26.3, 45 модов и карта, которая заканчивается в 20 000 блоках. У спавна обычный Minecraft, дальше аномалии, злые мобы и добыча, которой нет в ванили.</p>
+        <div class="hero__actions">
+          <a class="btn" href="/start/">Как начать играть</a>
+          <a class="btn btn--ghost" href="/mechanics/">Все механики</a>
+        </div>
+        <div class="facts">
+          <div><span class="fact__k">Версия</span><span class="fact__v">26.3</span></div>
+          <div><span class="fact__k">Загрузчик</span><span class="fact__v">Fabric</span></div>
+          <div><span class="fact__k">Слотов</span><span class="fact__v">42</span></div>
+          <div><span class="fact__k">Мир</span><span class="fact__v">20 000 блоков</span></div>
+        </div>
+      </div>
+
+      <div class="server" aria-label="Строка сервера в списке Minecraft">
+        <div class="server__bar">Список серверов Minecraft</div>
+        <div class="server__row is-active">
+          <div class="server__icon">RL</div>
+          <div>
+            <div class="server__name">RedLightMC</div>
+            <div class="server__motd">Выживание, кастомные механики</div>
+          </div>
+          <div class="server__meta">
+            <div class="server__pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="server__count">42</span>
+          </div>
+        </div>
+        <div class="server__foot">Адрес: <span class="mono">redlightmc.fun</span>. Порт указывать не нужно, сервер сам находит его по записи домена.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section__head">
+      <p class="kicker">Подключение</p>
+      <h2>Три шага и ты в игре</h2>
+    </div>
+    <div class="grid grid--3">
+      <article class="card">
+        <span class="card__num">01</span>
+        <h3>Собрать клиент</h3>
+        <p>Java Edition, Fabric Loader под 26.3 и модпак сервера. Сборка лежит в Discord, там же помогают, если что-то не ставится.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">02</span>
+        <h3>Добавить адрес</h3>
+        <p>В списке серверов вписать <span class="mono">redlightmc.fun</span>. Порт не нужен. Лицензия не требуется.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">03</span>
+        <h3>Получить доступ</h3>
+        <p>Сервер закрытый: сначала напиши в Discord, тебя добавят в вайтлист. Дальше <span class="mono">/register пароль пароль</span> при первом входе.</p>
+      </article>
+    </div>
+    <div class="note">Подробная инструкция со всеми командами и разбором ошибок входа: <a href="/start/">Как начать играть</a>.</div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section__head">
+      <p class="kicker">Мир</p>
+      <h2>Что работает не так, как в ванили</h2>
+      <p class="lead">Шесть вещей, которые замечаешь в первый вечер. Полный список из двадцати с лишним механик на отдельной странице.</p>
+    </div>
+    <div class="grid grid--3">
+      <article class="card">
+        <h3>Сложность по расстоянию</h3>
+        <p>Мобы крепнут не по биомам, а по удалению от спавна: до 3000 блоков ваниль, дальше здоровье до ×2.5, урон до ×2 и скелеты, которые почти не мажут.</p>
+      </article>
+      <article class="card">
+        <h3>Аномалии в дальних землях</h3>
+        <p>За 6000 блоков от центра появляются зоны радиусом до 3000. Внутри свои эффекты, следы разрушений и добыча, которой нет больше нигде.</p>
+      </article>
+      <article class="card">
+        <h3>Варпы на магнетитах</h3>
+        <p>Два магнетита и компас возвращения дают одноразовый телепорт на 16 до 5000 блоков. Работает в обе стороны только парами и стоит эффектов.</p>
+      </article>
+      <article class="card">
+        <h3>Могилы вместо разброса</h3>
+        <p>После смерти вещи остаются в могиле на месте гибели, координаты приходят в чат. Могила стоит около восьми дней и защищена от лавы.</p>
+      </article>
+      <article class="card">
+        <h3>Новый ландшафт</h3>
+        <p>Tectonic поднимает горы до 320 блоков, Incendium переделывает Незер, Nullscape превращает Энд в чужой мир. Карты и базы приходится строить заново, по-настоящему.</p>
+      </article>
+      <article class="card">
+        <h3>ПВО из арбалета</h3>
+        <p>Фейерверк со звёздочкой, выпущенный из арбалета, сам догоняет элитру или фантома. Обычный запуск с руки работает как раньше.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="bench">
+      <div>
+        <p class="kicker">Моды</p>
+        <h2>45 модов, из них видно примерно двадцать</h2>
+        <p class="lead">Остальные это библиотеки и оптимизация: они не добавляют предметов, но без них сервер не держит сорок человек.</p>
+        <p>Клиентская часть ставится из модпака: Voxy для дальней прорисовки, Plasmo Voice для голоса, Emotecraft и Custom Player Models для анимаций и моделей, PatPat для поглаживаний.</p>
+        <p><a href="/mods/">Список модов с описанием</a></p>
+      </div>
+      <div class="card">
+        <ul class="list">
+          <li><b>Incendium</b><span>Новые биомы, структуры и оружие в Незере</span></li>
+          <li><b>Nullscape</b><span>Переработка Энда: биомы и рельеф</span></li>
+          <li><b>Fletcher Table</b><span>Стол лучника: сборка стрел из наконечника, палки и оперения</span></li>
+          <li><b>Lodestone Warps</b><span>Телепорты на магнетитах с ценой в эффектах</span></li>
+          <li><b>Universal Graves</b><span>Могилы с вещами после смерти</span></li>
+          <li><b>HoeFarm</b><span>Мотыга собирает и пересаживает поле</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section__head">
+      <p class="kicker">Обновления</p>
+      <h2>Что дальше</h2>
+    </div>
+    <ul class="tl">
+      <li class="is-done">
+        <span class="when">Сделано</span>
+        <h3>Базовые удобства</h3>
+        <p>Уведомления в чате, общий список команд, быстрое опадание листьев, стопки дропа, отравление сырой едой.</p>
+      </li>
+      <li>
+        <span class="when">В работе</span>
+        <h3>Инструменты и PvP</h3>
+        <p>Мотыга 3×3, зелье телепортации, выбивание голов, распил аметиста, фантомы дальше 5000 блоков.</p>
+      </li>
+      <li>
+        <span class="when">Концепт</span>
+        <h3>Метеориты и радиация</h3>
+        <p>Падающие метеориты, заражённые зоны и артефакты с постоянными эффектами.</p>
+      </li>
+    </ul>
+    <p><a href="/updates/">Подробнее об обновлениях</a></p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <span>RedLightMC, выживание на Fabric 26.3</span>
+    <a href="https://discord.gg/Krrnkv3Zxz">Discord сервера</a>
+    <a href="/rules/">Правила</a>
+    <span class="mono">redlightmc.fun</span>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>
