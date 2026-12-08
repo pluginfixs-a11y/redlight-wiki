@@ -27,8 +27,10 @@
         ta.value = value;
         document.body.appendChild(ta);
         ta.select();
-        try { document.execCommand('copy'); done(); } catch (e) { flash('Не удалось скопировать'); }
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
         document.body.removeChild(ta);
+        if (ok) { done(); } else { flash('Не удалось скопировать'); }
       }
     });
   });

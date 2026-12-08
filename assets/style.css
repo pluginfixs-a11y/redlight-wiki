@@ -29,6 +29,8 @@
 
 html { scroll-behavior: smooth; }
 
+[id] { scroll-margin-top: 80px; }
+
 body {
   margin: 0;
   background: var(--bg);
@@ -224,17 +226,6 @@ strong { color: var(--text); font-weight: 600; }
 
 .bench { display: grid; gap: 40px; grid-template-columns: 1.1fr 1fr; align-items: start; }
 
-.pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 10px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  font: 500 13px/1 var(--mono);
-  color: var(--dim);
-}
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -339,7 +330,6 @@ strong { color: var(--text); font-weight: 600; }
 .mech:last-child { border-bottom: 0; }
 .mech__top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
 .mech h3 { font-family: var(--serif); font-size: 24px; }
-.mech__tags { display: flex; gap: 8px; margin-left: auto; }
 .mech p { max-width: var(--read); }
 .mech__num { font: 500 13px/1 var(--mono); color: var(--red-text); }
 
@@ -380,7 +370,7 @@ strong { color: var(--text); font-weight: 600; }
   vertical-align: top;
 }
 .mods td:first-child { color: var(--text); white-space: nowrap; }
-.mods .tag { font: 500 12px/1 var(--mono); color: var(--muted); white-space: nowrap; }
+
 
 /* ---------- обновления ---------- */
 
