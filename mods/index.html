@@ -105,14 +105,23 @@
     </table>
 
     <h2 id="build" style="margin:56px 0 8px">Что ставить в клиент</h2>
-    <p>Обязательных модов нет: всё, что меняет игру, стоит на сервере. Чистый клиент 26.3 заходит и играет. Скачивать нужно только то, что добавляет графику и удобства на твоей стороне.</p>
+    <p>Всё, что меняет игру, стоит на сервере. В клиент идёт только сборка: загрузчик, моды на графику и эмоции. Скачивать серверные моды из таблиц выше не нужно.</p>
     <ul class="list">
-      <li><b>1. Loader</b><span>Поставить Fabric Loader для 26.3 с <a href="https://fabricmc.net/use/">fabricmc.net/use</a> и создать профиль в лаунчере</span></li>
-      <li><b>2. Память</b><span>Выделить 4 ГБ и больше, если ставите моды с графикой</span></li>
-      <li><b>3. Адрес</b><span>В списке серверов вписать redlightmc.fun, порт не указывать</span></li>
-      <li><b>4. Моды</b><span>В папку mods: <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> и <a href="https://modrinth.com/mod/voxy">Voxy</a> для дальней прорисовки, по желанию</span></li>
+      <li><b>1. Loader</b><span>Fabric Loader для 26.3 с <a href="https://fabricmc.net/use/">fabricmc.net/use</a>, профиль в лаунчере</span></li>
+      <li><b>2. Память</b><span>4 ГБ и больше: Voxy любит память</span></li>
+      <li><b>3. Адрес</b><span>redlightmc.fun, порт не указывать</span></li>
     </ul>
-    <p>Моды из таблиц выше ставить не нужно: это серверная часть, она уже работает. Клиенту от них ничего не требуется.</p>
+    <table class="mods">
+      <thead><tr><th>Клиентский мод</th><th>Зачем</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://modrinth.com/mod/fabric-api">Fabric API</a></td><td>База для остальных модов</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/voxy">Voxy</a></td><td>Дальняя прорисовка, сервер отдаёт ей данные</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/voxy-server-side">Voxy Server Side</a></td><td>Серверная часть Voxy, ставь вместе с ним</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/patpat">PatPat</a></td><td>Поглаживания игроков и мобов</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/emotecraft">Emotecraft</a></td><td>Эмоции и анимации</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/nofigura">NoFigura</a></td><td>Отключает сторонние модели Figura, чтобы не ломались скины</td></tr>
+      </tbody>
+    </table>
 
     <h2 style="margin:56px 0 8px">Что не видно в игре</h2>
     <p>Эти моды не добавляют предметов и команд, но без них сервер не держал бы сорок человек: Chunky, C2ME, FerriteCore, Krypton, Lithium, spark, Fabric API, FConfigLib, JamLib, OtterLib, Balm, Puzzles Lib, Polymer, Forge Config API Port, Lithostitched, Voxy Server Side.</p>
