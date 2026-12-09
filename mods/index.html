@@ -50,7 +50,7 @@
   <section class="section">
     <p class="kicker">Моды</p>
     <h1 style="font-size:clamp(32px,4.4vw,52px);max-width:760px">Что стоит на сервере</h1>
-    <p class="lead">45 модов, из них примерно тридцать меняют игру. Остальные это библиотеки и оптимизация: их видно только по стабильности сервера.</p>
+    <p class="lead">55 модов, из них примерно тридцать меняют игру. Остальные это библиотеки и оптимизация: их видно только по стабильности сервера.</p>
 
     <div class="note" style="margin-top:32px">Серверные моды отдельно ставить не нужно, они уже работают. В клиент идут только моды из блока ниже, и то по желанию.</div>
 
@@ -61,7 +61,6 @@
       <tbody>
         <tr><td><a href="https://modrinth.com/mod/fabric-api">Fabric API</a></td><td>База для остальных модов, без него не запустится ни один</td></tr>
         <tr><td><a href="https://modrinth.com/mod/voxy">Voxy</a></td><td>Дальняя прорисовка. Без него серверные данные уходят зря, горизонт обычный</td></tr>
-        <tr><td><a href="https://modrinth.com/mod/voxy-server-side">Voxy Server Side</a></td><td>Серверная часть Voxy, ставится вместе с ним</td></tr>
         <tr><td><a href="https://modrinth.com/mod/emotecraft">Emotecraft</a></td><td>Эмоции и анимации. Без него чужих эмоций не видно и свои не сыграть</td></tr>
         <tr><td><a href="https://modrinth.com/mod/simple-voice-chat">Simple Voice Chat</a></td><td>Голосовой чат. Без него не слышно других и не сказать самому</td></tr>
         <tr><td><a href="https://modrinth.com/mod/patpat">PatPat</a></td><td>Поглаживание игроков и мобов пустой рукой с Shift</td></tr>
@@ -75,8 +74,8 @@
       <li><b>3. Адрес</b><span>redlightmc.fun, порт не указывать</span></li>
     </ul>
 
-    <h2 id="qol" style="margin:48px 0 8px">Что можно поставить для удобства</h2>
-    <p>Моды на интерфейс, инвентарь и карту разрешены. Они не играют вместо тебя, но экономят время. Полный список и запреты в <a href="/rules/">правилах</a>.</p>
+    <h2 id="qol" style="margin:48px 0 8px">Что можно поставить</h2>
+    <p>Клиентские моды разрешены почти любые: интерфейс, карта, автоматизация, схематики. Нельзя только хак-клиенты и их функции, список в <a href="/rules/">правилах</a>.</p>
     <table class="mods">
       <thead><tr><th>Мод</th><th>Что даёт</th></tr></thead>
       <tbody>
@@ -86,9 +85,12 @@
         <tr><td>Zoomify</td><td>Зум на клавишу</td></tr>
         <tr><td>Shulker Box Tooltip</td><td>Содержимое шалкера в подсказке</td></tr>
         <tr><td>Chest Tracker</td><td>Помнит, что лежит в сундуках</td></tr>
-        <tr><td>Xaero's Minimap</td><td>Миникарта и метки, без точек мобов и игроков</td></tr>
+        <tr><td>Xaero's Minimap</td><td>Миникарта, метки и точки мобов и игроков</td></tr>
+        <tr><td>Freecam</td><td>Камера отлетает для съёмки и разведки, персонаж стоит на месте</td></tr>
         <tr><td>Gamma Utils</td><td>Яркость выше ванильной, видно в пещерах без факела</td></tr>
-        <tr><td>Litematica</td><td>Просмотр схематик постройки, без автоматической постройки</td></tr>
+        <tr><td>Litematica</td><td>Схематики и авто-постройка по ним, Printer</td></tr>
+        <tr><td>Elytra Chestplate Swapper</td><td>Смена нагрудника и элитры одной клавишей</td></tr>
+        <tr><td>Autofish, автофермы</td><td>Рыбалка и фермы работают сами</td></tr>
       </tbody>
     </table>
 
@@ -139,11 +141,20 @@
         <tr><td>No Creeper Explosion</td><td>Криперы не ломают блоки, урон остаётся</td></tr>
         <tr><td>No Enderman Grief</td><td>Эндермены не поднимают блоки</td></tr>
         <tr><td>NetherPortalFix</td><td>Возврат через портал ведёт в тот же портал, а не в соседний</td></tr>
+        <tr><td>SkinsRestorer</td><td>Скины по нику без лицензии, команда <span class="mono">/skin</span></td></tr>
+        <tr><td>AfkPlus</td><td>АФК видно в списке игроков, автокик выключен</td></tr>
+        <tr><td>Styled Player List</td><td>Оформление списка игроков: шапка и подвал, цвета, измерения</td></tr>
+        <tr><td>Ledger</td><td>Логи блоков и инвентаря для админов, откат грифа</td></tr>
+        <tr><td>Discord MC Chat</td><td>Чат сервера и канал <span class="mono">#игра</span> в Discord связаны в обе стороны</td></tr>
+        <tr><td>EasyAuth</td><td>Вход по паролю: <span class="mono">/register</span> при первом заходе, дальше <span class="mono">/login</span></td></tr>
+        <tr><td>EndLock</td><td>Вход в Энд закрыт: портал Края не телепортирует, операторы проходят</td></tr>
+        <tr><td>Simple Voice Chat Radio</td><td>Радио в голосовом чате, музыку слышно рядом</td></tr>
+        <tr><td>Voice Chat Enhanced Groups</td><td>Быстрые группы в голосовом чате: создать и позвать одной командой</td></tr>
       </tbody>
     </table>
 
     <h2 style="margin:56px 0 8px">Что не видно в игре</h2>
-    <p>Эти моды не добавляют предметов и команд, но без них сервер не держал бы сорок человек: Chunky, C2ME, FerriteCore, Krypton, Lithium, spark, Fabric API, FConfigLib, JamLib, OtterLib, Balm, Puzzles Lib, Polymer, Forge Config API Port, Lithostitched, Voxy Server Side.</p>
+    <p>Эти моды не добавляют предметов и команд, но без них сервер не держал бы сорок человек: Chunky, C2ME, FerriteCore, Krypton, Lithium, spark, Fabric API, Fabric Language Kotlin, FConfigLib, JamLib, OtterLib, Balm, Puzzles Lib, Polymer, Forge Config API Port, Lithostitched, Player Animation Library, Voxy Server Side.</p>
     <p>Voxy Server Side работает только вместе с клиентским Voxy из сборки: он отдаёт игре дальнюю прорисовку рельефа.</p>
   </section>
 </main>
