@@ -254,6 +254,9 @@ strong { color: var(--text); font-weight: 600; }
 }
 .btn--ghost:hover { background: var(--surface); color: var(--text); }
 
+.dl { display: grid; gap: 14px; justify-items: start; margin: 20px 0 4px; }
+.dl-note { color: var(--muted); font-size: 14px; line-height: 1.55; max-width: 660px; margin: 0; }
+
 /* ---------- серверная строка (главный визуальный момент) ---------- */
 
 .server {
