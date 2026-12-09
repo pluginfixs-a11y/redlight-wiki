@@ -52,7 +52,45 @@
     <h1 style="font-size:clamp(32px,4.4vw,52px);max-width:760px">Что стоит на сервере</h1>
     <p class="lead">45 модов, из них примерно тридцать меняют игру. Остальные это библиотеки и оптимизация: их видно только по стабильности сервера.</p>
 
-    <div class="note" style="margin-top:32px">Моды ниже работают на серверной стороне, отдельно ставить их не нужно. Клиентская часть (Voxy, голосовой чат, анимации) приходит в сборке из Discord.</div>
+    <div class="note" style="margin-top:32px">Серверные моды отдельно ставить не нужно, они уже работают. В клиент идут только моды из блока ниже, и то по желанию.</div>
+
+    <h2 id="client" style="margin:56px 0 8px">Что поставить в клиент</h2>
+    <p>Обязательных модов нет: сервер работает на любом клиенте Fabric 26.3. Без этих пропадут отдельные возможности.</p>
+    <table class="mods">
+      <thead><tr><th>Клиентский мод</th><th>Что даёт и что будет без него</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://modrinth.com/mod/fabric-api">Fabric API</a></td><td>База для остальных модов, без него не запустится ни один</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/voxy">Voxy</a></td><td>Дальняя прорисовка. Без него серверные данные уходят зря, горизонт обычный</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/voxy-server-side">Voxy Server Side</a></td><td>Серверная часть Voxy, ставится вместе с ним</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/emotecraft">Emotecraft</a></td><td>Эмоции и анимации. Без него чужих эмоций не видно и свои не сыграть</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/simple-voice-chat">Simple Voice Chat</a></td><td>Голосовой чат. Без него не слышно других и не сказать самому</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/patpat">PatPat</a></td><td>Поглаживание игроков и мобов пустой рукой с Shift</td></tr>
+        <tr><td><a href="https://modrinth.com/mod/nofigura">NoFigura</a></td><td>Отключает сторонние модели Figura, чтобы не ломались скины</td></tr>
+      </tbody>
+    </table>
+
+    <ul class="list" style="margin-top:24px">
+      <li><b>1. Loader</b><span>Fabric Loader для 26.3 с <a href="https://fabricmc.net/use/">fabricmc.net/use</a>, профиль в лаунчере</span></li>
+      <li><b>2. Память</b><span>4 ГБ и больше: Voxy любит память</span></li>
+      <li><b>3. Адрес</b><span>redlightmc.fun, порт не указывать</span></li>
+    </ul>
+
+    <h2 id="qol" style="margin:48px 0 8px">Что можно поставить для удобства</h2>
+    <p>Моды на интерфейс, инвентарь и карту разрешены. Они не играют вместо тебя, но экономят время. Полный список и запреты в <a href="/rules/">правилах</a>.</p>
+    <table class="mods">
+      <thead><tr><th>Мод</th><th>Что даёт</th></tr></thead>
+      <tbody>
+        <tr><td>InvMove</td><td>Ходить и прыгать с открытым инвентарём или чатом</td></tr>
+        <tr><td>Inventory Profiles Next</td><td>Сортировка инвентаря, профили, автозамена инструмента</td></tr>
+        <tr><td>AppleSkin</td><td>Показывает насыщение и сколько его вернёт еда</td></tr>
+        <tr><td>Zoomify</td><td>Зум на клавишу</td></tr>
+        <tr><td>Shulker Box Tooltip</td><td>Содержимое шалкера в подсказке</td></tr>
+        <tr><td>Chest Tracker</td><td>Помнит, что лежит в сундуках</td></tr>
+        <tr><td>Xaero's Minimap</td><td>Миникарта и метки, без точек мобов и игроков</td></tr>
+        <tr><td>Gamma Utils</td><td>Яркость выше ванильной, видно в пещерах без факела</td></tr>
+        <tr><td>Litematica</td><td>Просмотр схематик постройки, без автоматической постройки</td></tr>
+      </tbody>
+    </table>
 
     <h2 style="margin:56px 0 8px">Мир</h2>
     <table class="mods">
@@ -101,25 +139,6 @@
         <tr><td>No Creeper Explosion</td><td>Криперы не ломают блоки, урон остаётся</td></tr>
         <tr><td>No Enderman Grief</td><td>Эндермены не поднимают блоки</td></tr>
         <tr><td>NetherPortalFix</td><td>Возврат через портал ведёт в тот же портал, а не в соседний</td></tr>
-      </tbody>
-    </table>
-
-    <h2 id="build" style="margin:56px 0 8px">Что ставить в клиент</h2>
-    <p>Всё, что меняет игру, стоит на сервере. В клиент идёт только сборка: загрузчик, моды на графику и эмоции. Скачивать серверные моды из таблиц выше не нужно.</p>
-    <ul class="list">
-      <li><b>1. Loader</b><span>Fabric Loader для 26.3 с <a href="https://fabricmc.net/use/">fabricmc.net/use</a>, профиль в лаунчере</span></li>
-      <li><b>2. Память</b><span>4 ГБ и больше: Voxy любит память</span></li>
-      <li><b>3. Адрес</b><span>redlightmc.fun, порт не указывать</span></li>
-    </ul>
-    <table class="mods">
-      <thead><tr><th>Клиентский мод</th><th>Зачем</th></tr></thead>
-      <tbody>
-        <tr><td><a href="https://modrinth.com/mod/fabric-api">Fabric API</a></td><td>База для остальных модов</td></tr>
-        <tr><td><a href="https://modrinth.com/mod/voxy">Voxy</a></td><td>Дальняя прорисовка, сервер отдаёт ей данные</td></tr>
-        <tr><td><a href="https://modrinth.com/mod/voxy-server-side">Voxy Server Side</a></td><td>Серверная часть Voxy, ставь вместе с ним</td></tr>
-        <tr><td><a href="https://modrinth.com/mod/patpat">PatPat</a></td><td>Поглаживания игроков и мобов</td></tr>
-        <tr><td><a href="https://modrinth.com/mod/emotecraft">Emotecraft</a></td><td>Эмоции и анимации</td></tr>
-        <tr><td><a href="https://modrinth.com/mod/nofigura">NoFigura</a></td><td>Отключает сторонние модели Figura, чтобы не ломались скины</td></tr>
       </tbody>
     </table>
 
