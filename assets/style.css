@@ -163,6 +163,10 @@ h3 { font-size: 21px; line-height: 1.25; }
 
 p { margin: 0 0 16px; color: var(--dim); }
 p.lead { font-size: 19px; color: var(--dim); max-width: 640px; }
+.prose { max-width: var(--read); }
+.prose p { margin: 0 0 14px; }
+.prose p:last-child { margin-bottom: 0; }
+.prose strong { color: var(--text); font-weight: 600; }
 
 strong { color: var(--text); font-weight: 600; }
 
