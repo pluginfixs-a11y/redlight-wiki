@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Как начать играть: RedLightMC</title>
-<meta name="description" content="Подключение к RedLightMC: Fabric 26.3, модпак, вайтлист, первый вход и первые команды.">
+<meta name="description" content="Подключение к RedLightMC: Fabric 26.3, клиентские моды, вайтлист, первый вход и первые команды.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=PT+Serif:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -15,14 +15,14 @@
 <meta property="og:site_name" content="RedLightMC">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Как начать играть: RedLightMC">
-<meta property="og:description" content="Подключение к RedLightMC: Fabric 26.3, модпак, вайтлист, первый вход и первые команды.">
+<meta property="og:description" content="Подключение к RedLightMC: Fabric 26.3, клиентские моды, вайтлист, первый вход и первые команды.">
 <meta property="og:url" content="https://wiki.redlightmc.fun/start/">
 <meta property="og:image" content="https://wiki.redlightmc.fun/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Как начать играть: RedLightMC">
-<meta name="twitter:description" content="Подключение к RedLightMC: Fabric 26.3, модпак, вайтлист, первый вход и первые команды.">
+<meta name="twitter:description" content="Подключение к RedLightMC: Fabric 26.3, клиентские моды, вайтлист, первый вход и первые команды.">
 <meta name="twitter:image" content="https://wiki.redlightmc.fun/assets/og.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"RedLightMC","alternateName":["Redlight","Редлайт","ред лайт","redlightmc"],"url":"https://wiki.redlightmc.fun/","inLanguage":"ru","about":{"@type":"VideoGame","name":"Minecraft","gamePlatform":"PC"}}
@@ -50,11 +50,11 @@
   <section class="section">
     <p class="kicker">Подключение</p>
     <h1 style="font-size:clamp(32px,4.4vw,52px);max-width:760px">Как начать играть</h1>
-    <p class="lead">Нужен лицензионный Java Edition, Fabric под 26.3 и модпак сервера. Порт указывать не нужно.</p>
+    <p class="lead">Нужен Java Edition и Fabric Loader под 26.3. Моды не обязательны, порт указывать не нужно.</p>
 
     <div class="split" style="margin-top:48px">
       <aside class="side">
-        <a href="#pack">1. Модпак</a>
+        <a href="#pack">1. Моды</a>
         <a href="#client">2. Клиент</a>
         <a href="#connect">3. Подключение</a>
         <a href="#whitelist">4. Вайтлист</a>
@@ -65,9 +65,9 @@
 
       <div>
         <section id="pack" class="mech">
-          <div class="mech__top"><span class="mech__num">01</span><h3>Забрать модпак в Discord</h3></div>
-          <p>Сборка клиента лежит в Discord сервера. Там же выдают доступ и отвечают на вопросы. Ставить моды по одному из интернета не надо: сборка собрана под сервер, версии модов в ней уже совместимы.</p>
-          <p><a class="btn btn--ghost" href="https://discord.gg/Krrnkv3Zxz">Открыть Discord</a></p>
+          <div class="mech__top"><span class="mech__num">01</span><h3>Моды для клиента</h3></div>
+          <p>Обязательных модов нет: всё, что меняет игру, стоит на сервере. В клиент по желанию ставятся Fabric API, Voxy, PatPat, Emotecraft и NoFigura, ссылки в разделе <a href="/mods/">Моды</a>. Готовой сборки одним архивом нет, файлы качаются по отдельности.</p>
+          <p><a class="btn btn--ghost" href="/mods/">Список модов</a></p>
         </section>
 
         <section id="client" class="mech">
@@ -75,7 +75,7 @@
           <p>Сервер работает на Fabric 26.3. Что нужно сделать:</p>
           <ul class="list">
             <li><b>Loaders</b><span>Поставить Fabric Loader для 26.3 с fabricmc.net/use, создать профиль в лаунчере</span></li>
-            <li><b>Моды</b><span>Положить файлы из модпака в папку mods профиля</span></li>
+            <li><b>Моды</b><span>По желанию: файлы из раздела «Моды» в папку mods профиля</span></li>
             <li><b>Память</b><span>Выделить 4 ГБ и больше: Voxy и дальняя прорисовка любят память</span></li>
             <li><b>Java</b><span>Подойдёт та, что ставит лаунчер, отдельная установка не нужна</span></li>
           </ul>
@@ -118,7 +118,7 @@
             <li><b>Не видно сервер</b><span>Проверь версию клиента: нужна 26.3 и Fabric, ванильный клиент не подойдёт</span></li>
             <li><b>Кикнуло сразу</b><span>Скорее всего нет вайтлиста: напиши в Discord</span></li>
             <li><b>Чёрный экран, лаги</b><span>Убери Voxy из mods, видеокарта не тянет дальнюю прорисовку</span></li>
-            <li><b>Вылет при загрузке мира</b><span>Не хватает памяти или моды из сборки стоят не те: переставь сборку целиком</span></li>
+            <li><b>Вылет при загрузке мира</b><span>Не хватает памяти или версия мода не подходит: проверь файлы в разделе «Моды»</span></li>
           </ul>
           <div class="note">Правила сервера: <a href="/rules/">отдельная страница</a>. Полный список механик: <a href="/mechanics/">здесь</a>.</div>
         </section>
