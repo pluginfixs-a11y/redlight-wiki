@@ -370,6 +370,9 @@ strong { color: var(--text); font-weight: 600; }
   vertical-align: top;
 }
 .mods td:first-child { color: var(--text); white-space: nowrap; }
+.mods a.dl { color: var(--red-text); border-bottom: 1px solid rgba(239, 98, 85, 0.35); }
+.mods a.dl:hover { color: #fff; border-bottom-color: rgba(255, 255, 255, 0.4); }
+.mods .dl-none { color: var(--muted); font-size: 14px; }
 
 
 /* ---------- обновления ---------- */
