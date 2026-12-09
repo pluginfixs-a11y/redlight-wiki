@@ -299,7 +299,7 @@ strong { color: var(--text); font-weight: 600; }
 }
 
 .server__name { color: var(--text); font: 500 17px/1.3 var(--sans); }
-.server__motd { color: var(--muted); font: 400 14px/1.4 var(--mono); margin-top: 4px; }
+.server__motd { color: var(--dim); font: 400 14px/1.4 var(--mono); margin-top: 4px; }
 .server__meta { display: flex; align-items: center; gap: 14px; }
 .server__pips { display: flex; gap: 2px; align-items: flex-end; height: 12px; }
 .server__pips i { display: block; width: 3px; background: #5ea45f; border-radius: 1px; }
