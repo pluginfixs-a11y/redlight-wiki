@@ -52,7 +52,7 @@
     <h1 style="font-size:clamp(32px,4.4vw,52px);max-width:760px">Моды RedLightMC</h1>
     <p class="lead">Что меняется в игре и что из этого ставить в клиент. Список ниже, клиентская часть отдельно.</p>
 
-    <div class="note" style="margin-top:32px">В клиент ставятся моды из блока ниже: Voxy, Voxy Server Side, PatPat, NoFigura и Emotecraft нужны для полной игры, остальное по желанию.</div>
+    <div class="note" style="margin-top:32px">В клиент ставятся моды из блока ниже: Voxy, Voxy Server Side, PatPat, NoFigura и Emotecraft нужны для полной игры, Simple Voice Chat для голоса, остальное по желанию.</div>
 
     <h2 id="client" style="margin:56px 0 8px">Что поставить в клиент</h2>
     <div class="dl">
@@ -79,6 +79,26 @@
       <li><b>1. Loader</b><span>Fabric Loader для 26.3 с <a href="https://fabricmc.net/use/">fabricmc.net/use</a>, профиль в лаунчере</span></li>
       <li><b>2. Память</b><span>4 ГБ и больше: Voxy любит память</span></li>
       <li><b>3. Адрес</b><span>redlightmc.fun, порт не указывать</span></li>
+    </ul>
+
+    <h2 id="voice" style="margin:48px 0 8px">Голосовой чат</h2>
+    <p>Сервер работает на Simple Voice Chat 2.6.27, звук идёт по UDP 20537 (c6.play2go.cloud:20537). Аккаунт и пароль не нужны, всё внутри мода. Кто уже сидит на Plasmo Voice, тому нужен аддон-мост: своего серверного PlasmoVoice на сервере больше нет, чистый Plasmo без аддона голос не даст.</p>
+    <table class="mods">
+      <thead><tr><th>С чем играешь</th><th>Что ставить в клиент</th></tr></thead>
+      <tbody>
+        <tr><td>Simple Voice Chat</td><td>Simple Voice Chat 2.6.27+26.3 и Fabric API. Клавиша V, настройки в меню мода, микрофон выбирается там же</td></tr>
+        <tr><td>Plasmo Voice</td><td>Plasmo Voice 2.2.0 для 26.3, аддон PV-addon Simple Voice Chat Support 1.0.1 (Fabric 26.3, проект 1730292 на CurseForge) и Fabric API. Клиент Simple Voice Chat вместе с аддоном не ставить: два клиента полезут в один голосовой канал</td></tr>
+      </tbody>
+    </table>
+    <div class="note" style="margin-top:16px">Аддон сторонний и пока в бете. Если с ним проблемы, убери его и поставь обычный Simple Voice Chat.</div>
+
+    <h2 id="discs" style="margin:48px 0 8px">Диски по ссылке</h2>
+    <p>На сервере стоит URLCustomDiscs: свой музыкальный диск делает любой игрок из файла по ссылке. Клиенту ставить ничего не нужно, сервер выдаёт свой ресурспак, его надо принять при входе, иначе чужой диск не заиграет.</p>
+    <ul class="list">
+      <li><b>Команда</b><span class="mono">/customdisc create &lt;mono|stereo&gt; "название" ссылка</span></li>
+      <li><b>Ссылка</b><span>только прямой файл mp3, ogg или wav. Страницы YouTube и SoundCloud не подходят</span></li>
+      <li><b>Лимиты</b><span>10 дисков за 5 минут, файл до 12 МБ</span></li>
+      <li><b>Кому достанется</b><span>диск получает автор, остальные слышат его в музыкальном блоке. Переименовать или удалить может только автор и оператор</span></li>
     </ul>
 
     <h2 id="qol" style="margin:48px 0 8px">Что можно поставить</h2>
