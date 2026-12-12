@@ -52,7 +52,7 @@
     <h1 style="font-size:clamp(32px,4.4vw,52px);max-width:760px">Моды RedLightMC</h1>
     <p class="lead">Что меняется в игре и что из этого ставить в клиент. Список ниже, клиентская часть отдельно.</p>
 
-    <div class="note" style="margin-top:32px">В клиент ставятся моды из блока ниже: Voxy, Voxy Server Side, PatPat, NoFigura и Emotecraft нужны для полной игры, Simple Voice Chat для голоса, остальное по желанию.</div>
+    <div class="note" style="margin-top:32px">В клиент ставятся моды из блока ниже. Fabric API и Sodium нужны всем, Voxy, Voxy Server Side, PatPat, NoFigura и Emotecraft для полной игры, Simple Voice Chat для голоса, остальное по желанию.</div>
 
     <h2 id="client" style="margin:56px 0 8px">Что поставить в клиент</h2>
     <div class="dl">
@@ -90,15 +90,15 @@
         <tr><td>Plasmo Voice</td><td>Plasmo Voice 2.2.0 для 26.3, аддон <a href="https://www.curseforge.com/minecraft/mc-mods/pv-addon-simple-voice-chat-support">PV-addon Simple Voice Chat Support</a> 1.0.1 (Fabric 26.3) и Fabric API. Клиент Simple Voice Chat вместе с аддоном не ставить: два клиента полезут в один голосовой канал</td></tr>
       </tbody>
     </table>
-    <div class="note" style="margin-top:16px">Аддон сторонний и пока в бете. Если с ним проблемы, убери его и поставь обычный Simple Voice Chat.</div>
+    <div class="note" style="margin-top:16px">Аддон сторонний и пока в бете. Если с ним проблемы, убери аддон и сам Plasmo Voice, поставь обычный Simple Voice Chat. В архиве лежит клиент Simple Voice Chat: если ставишь аддон, этот файл из набора не ставь.</div>
 
     <h2 id="discs" style="margin:48px 0 8px">Диски по ссылке</h2>
     <p>На сервере стоит URLCustomDiscs: свой музыкальный диск делает любой игрок из файла по ссылке. Клиенту ставить ничего не нужно, сервер выдаёт свой ресурспак, его надо принять при входе, иначе чужой диск не заиграет.</p>
     <ul class="list">
       <li><b>Команда</b><span class="mono">/customdisc create &lt;mono|stereo&gt; "название" ссылка</span></li>
       <li><b>Ссылка</b><span>только прямой файл mp3, ogg или wav. Страницы YouTube и SoundCloud не подходят</span></li>
-      <li><b>Лимиты</b><span>10 дисков за 5 минут, файл до 12 МБ</span></li>
-      <li><b>Кому достанется</b><span>диск получает автор, остальные слышат его в музыкальном блоке. Переименовать или удалить может только автор и оператор</span></li>
+      <li><b>Лимиты</b><span>10 дисков всего на сервер, трек до 5 минут, файл до 12 МБ</span></li>
+      <li><b>Кому достанется</b><span>диск получает автор, остальные слышат его в музыкальном блоке. Переименовать или удалить может оператор, обычному игроку эти команды недоступны</span></li>
     </ul>
 
     <h2 id="qol" style="margin:48px 0 8px">Что можно поставить</h2>
