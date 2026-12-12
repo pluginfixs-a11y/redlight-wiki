@@ -43,33 +43,4 @@
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   }
-
-  // Кнопка на /mods/: качает клиентские моды прямо с CDN Modrinth.
-  // Версии закреплены под сервер 26.3, поэтому ссылки статические, без запросов к API.
-  var dlBtn = document.getElementById('download-mods');
-  if (dlBtn) {
-    var FILES = [
-      'https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar',
-      'https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2%2Bmc26.3.jar',
-      'https://cdn.modrinth.com/data/fxxUqruK/versions/iIrM8ZKQ/voxy-0.2.20-beta.jar',
-      'https://cdn.modrinth.com/data/84zcagOb/versions/ETxYoOtv/voxy-server-side-fabric.jar',
-      'https://cdn.modrinth.com/data/ha1mEyJS/versions/fN0Xg4Uq/PlayerAnimationLibMerged-1.3.0%2Bmc.26.x.jar',
-      'https://cdn.modrinth.com/data/pZ2wrerK/versions/jjfj4MtR/emotecraft-for-MC26.1-26.4-3.6.0-a.build.181.jar',
-      'https://cdn.modrinth.com/data/dw7LChq9/versions/WVRk2pJA/PatPat-1.3.2%2B26.3%2Bfabric.jar',
-      'https://cdn.modrinth.com/data/qMYudiOM/versions/uNiC6Sw2/nofigura-0.1.6.14%2B26.3-fabric-mc.jar',
-      'https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar'
-    ];
-    dlBtn.addEventListener('click', function () {
-      FILES.forEach(function (url, i) {
-        setTimeout(function () {
-          var a = document.createElement('a');
-          a.href = url;
-          a.rel = 'noopener';
-          document.body.appendChild(a);
-          a.click();
-          a.remove();
-        }, i * 450);
-      });
-    });
-  }
 })();
