@@ -82,6 +82,16 @@
       <li><b>3. Адрес</b><span>redlightmc.fun, порт не указывать</span></li>
     </ul>
 
+    <h2 id="fps" style="margin:48px 0 8px">Если просел FPS</h2>
+    <p>Voxy рисует дальний LOD поверх обычных чанков, и это стоит кадров. На слабой видеокарте 60 fps вместо 120 это цена дальней прорисовки, а не загрузка с сервера: VSS отдаёт даль один раз, потом только правки, повторно ничего не качает. Если клиент просит больше, чем рисует, он зря качает и разбирает лишнее.</p>
+    <ul class="list">
+      <li><b>Графическое API</b><span>OpenGL. На Vulkan в 26.3 Voxy даль не рисует, и высокий fps там без дальней прорисовки</span></li>
+      <li><b>Ванильная дальность</b><span>8 чанков, остальное рисует Voxy</span></li>
+      <li><b>Voxy</b><span>дальность 128-160 чанков (<span class="mono">section_render_distance</span> 4.0-5.0), <span class="mono">sub_division_size</span> 96, <span class="mono">ssao_mode</span> basic, <span class="mono">service_threads</span> 3</span></li>
+      <li><b>VSS</b><span><span class="mono">lod.distance_chunks</span> 128, <span class="mono">max_columns_per_second</span> 2000, <span class="mono">far_players.enabled</span> false, <span class="mono">map_ingestion.enabled</span> false если нет карты</span></li>
+    </ul>
+    <p>Файлы лежат в папке профиля: <span class="mono">config/voxy-config.json</span> и <span class="mono">config/vss-client-config.yaml</span>. После правки VSS выполни <span class="mono">/vss reload</span> и перезайди. Совсем не тянет: убери Voxy.</p>
+
     <h2 id="voice" style="margin:48px 0 8px">Голосовой чат</h2>
     <p>Сервер работает на Simple Voice Chat 2.6.27, звук идёт по UDP 20537 (c6.play2go.cloud:20537). Аккаунт и пароль не нужны, всё внутри мода. Кто уже сидит на Plasmo Voice, тому нужен аддон: своего серверного PlasmoVoice на сервере больше нет, чистый Plasmo без аддона голос не даст.</p>
     <table class="mods">
